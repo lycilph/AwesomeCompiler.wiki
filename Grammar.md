@@ -52,8 +52,8 @@ parameters     → IDENTIFIER ( "," IDENTIFIER )* ;
 arguments      → expression ( "," expression )* ;
 
 Lexical Grammar:
-NUMBER         → DIGIT+ ( "." DIGIT+ )? ;
-STRING         → "\"" <any char except "\"">* "\"" ;
-IDENTIFIER     → ALPHA ( ALPHA | DIGIT )* ;
-ALPHA          → "a" ... "z" | "A" ... "Z" | "_" ;
-DIGIT          → "0" ... "9" ;
+* NUMBER         → DIGIT+ ( "." DIGIT+ )? ;
+* STRING         → "\"" <any char except "\"">* "\"" ;
+* IDENTIFIER     → ALPHA ( ALPHA | DIGIT )* ;
+* ALPHA          → "a" ... "z" | "A" ... "Z" | "_" ;
+* DIGIT          → "0" ... "9" ;
