@@ -3,4 +3,6 @@ Welcome to the AwesomeCompiler wiki!
 Links:
 * Book: https://craftinginterpreters.com/contents.html
 * Github: https://github.com/munificent/craftinginterpreters
-* Misc info: https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl#:~:text=A%20lexer%20generator%20works%20by,for%20a%20table%2Ddriven%20lexer.
+* Misc info: 
+  * https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl#:~:text=A%20lexer%20generator%20works%20by,for%20a%20table%2Ddriven%20lexer.
+  * https://github.com/codewitch-honey-crisis/pck
