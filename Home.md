@@ -1,5 +1,6 @@
 Welcome to the AwesomeCompiler wiki!
 
-Link to the book: https://craftinginterpreters.com/contents.html
-
-Link to the github repository: https://github.com/munificent/craftinginterpreters
+Links:
+* Book: https://craftinginterpreters.com/contents.html
+* Github: https://github.com/munificent/craftinginterpreters
+* Misc info: https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl#:~:text=A%20lexer%20generator%20works%20by,for%20a%20table%2Ddriven%20lexer.
