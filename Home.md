@@ -14,3 +14,4 @@ Regular expression parsers:
 Graphviz for visualizing graphs of regular expressions, NFAs, ASTs and so on
 * https://graphviz.org/doc/info/lang.html
 * https://graphviz.org/docs/layouts/dot/
+* Editor: http://magjac.com/graphviz-visual-editor/
