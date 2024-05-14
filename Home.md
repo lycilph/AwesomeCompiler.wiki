@@ -10,3 +10,7 @@ Links:
 Regular expression parsers:
 * https://github.com/sblom/RegExtract
 * https://github.com/aistrate/RegexParser
+
+Graphviz for visualizing graphs of regular expressions, NFAs, ASTs and so on
+* https://graphviz.org/doc/info/lang.html
+* https://graphviz.org/docs/layouts/dot/
