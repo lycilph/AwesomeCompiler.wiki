@@ -5,4 +5,5 @@ Supported nodes are:
 * CharacterSets (positive [a-z] and negative [^a-z])
   * Single characters and ranges
 * Match all (.)
+* Escaped characters \.
 * Grouping ()
