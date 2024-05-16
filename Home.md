@@ -14,6 +14,7 @@ Thompsons construction algorithm for converting Regular expressions to NFAs
 DFA state minimization
 * https://www.youtube.com/watch?v=0XaGAkY09Wc
 * Table filling algo: https://www.youtube.com/watch?v=n5Q1v2lI2PQ
+* Hopcroft: https://www.irjet.net/archives/V10/i1/IRJET-V10I194.pdf
 
 Regular expression parsers:
 * https://github.com/sblom/RegExtract
