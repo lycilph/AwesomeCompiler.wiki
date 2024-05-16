@@ -11,6 +11,9 @@ Thompsons construction algorithm for converting Regular expressions to NFAs
 * https://en.wikipedia.org/wiki/Thompson%27s_construction
 * https://tajseer.wordpress.com/wp-content/uploads/2014/06/re-nfa-dfa.pdf
 
+DFA state minimization
+* https://www.youtube.com/watch?v=0XaGAkY09Wc
+
 Regular expression parsers:
 * https://github.com/sblom/RegExtract
 * https://github.com/aistrate/RegexParser
