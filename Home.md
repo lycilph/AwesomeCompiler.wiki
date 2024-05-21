@@ -7,6 +7,9 @@ Links:
   * https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl#:~:text=A%20lexer%20generator%20works%20by,for%20a%20table%2Ddriven%20lexer.
   * https://github.com/codewitch-honey-crisis/pck
 
+Antlr stuff:
+* https://tomassetti.me/antlr-mega-tutorial/
+
 Thompsons construction algorithm for converting Regular expressions to NFAs
 * https://en.wikipedia.org/wiki/Thompson%27s_construction
 * https://tajseer.wordpress.com/wp-content/uploads/2014/06/re-nfa-dfa.pdf
