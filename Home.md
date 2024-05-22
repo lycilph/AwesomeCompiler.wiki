@@ -9,6 +9,7 @@ Links:
 
 Antlr stuff:
 * https://tomassetti.me/antlr-mega-tutorial/
+* https://github.com/Doddler/Scripting-Language-Guide
 
 Thompsons construction algorithm for converting Regular expressions to NFAs
 * https://en.wikipedia.org/wiki/Thompson%27s_construction
