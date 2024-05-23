@@ -7,6 +7,9 @@ Links:
   * https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl#:~:text=A%20lexer%20generator%20works%20by,for%20a%20table%2Ddriven%20lexer.
   * https://github.com/codewitch-honey-crisis/pck
 
+Going from a DFA to a lexer
+* https://www.cs.cornell.edu/courses/cs4120/2023sp/notes.html?id=leximpl
+
 Antlr stuff:
 * https://tomassetti.me/antlr-mega-tutorial/
 * https://github.com/Doddler/Scripting-Language-Guide
