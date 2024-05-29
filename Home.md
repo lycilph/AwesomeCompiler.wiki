@@ -33,4 +33,5 @@ Graphviz for visualizing graphs of regular expressions, NFAs, ASTs and so on
 * Editor: http://magjac.com/graphviz-visual-editor/
 
 Visualizing graphs in WPF
-* https://github.com/microsoft/automatic-graph-layout
+* https://www.microsoft.com/en-us/research/project/microsoft-automatic-graph-layout/?from=https://research.microsoft.com/en-us/projects/msagl/&type=exact#Layouts
+  * Github: https://github.com/microsoft/automatic-graph-layout
