@@ -1,6 +1,15 @@
-Grammar Identifier
+Grammer: "Grammar" STRING
+         "Productions" Production*
+         "Lexer" Rule*
+         EOF
 
-Productions
+Production:    IDENTIFIER Alternation
+Alternation:   Concatenation ("|" Concatenation)
+Concatenation: Star*
+Star:          Plus "*"
+Plus:          Optional "+"
+Optional:      Primary "?"
+Primary:       RULE
+             | "(" Alternation ")"
 
-Rules
-Identifier: [a-zA-Z_]([a-zA-Z_0-9])*
+Rule: IDENTIFIER "string" ("->" "skip")?
