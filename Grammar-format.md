@@ -1,8 +1,8 @@
-Grammer:
-* "Grammar" STRING
-* "Productions" Production*
-* "Lexer" Rule*
-* EOF
+```
+Grammer: "Grammar" STRING
+         "Productions" Production*
+         "Lexer" Rule*
+         EOF
 
 Production:    IDENTIFIER Alternation\
 Alternation:   Concatenation ("|" Concatenation)\
@@ -14,3 +14,4 @@ Primary:       RULE\
              | "(" Alternation ")"
 
 Rule: IDENTIFIER "string" ("->" "skip")?
+```
