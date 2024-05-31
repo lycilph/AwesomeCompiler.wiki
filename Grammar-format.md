@@ -4,13 +4,13 @@ Grammer: "Grammar" STRING
          "Lexer" Rule*
          EOF
 
-Production:    IDENTIFIER Alternation\
-Alternation:   Concatenation ("|" Concatenation)\
-Concatenation: Star*\
-Star:          Plus "*"\
-Plus:          Optional "+"\
-Optional:      Primary "?"\
-Primary:       RULE\
+Production:    IDENTIFIER Alternation
+Alternation:   Concatenation ("|" Concatenation)
+Concatenation: Star*
+Star:          Plus "*"
+Plus:          Optional "+"
+Optional:      Primary "?"
+Primary:       RULE
              | "(" Alternation ")"
 
 Rule: IDENTIFIER STRING ("->" "skip")?
