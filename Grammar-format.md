@@ -13,5 +13,5 @@ Optional:      Primary "?"\
 Primary:       RULE\
              | "(" Alternation ")"
 
-Rule: IDENTIFIER "string" ("->" "skip")?
+Rule: IDENTIFIER STRING ("->" "skip")?
 ```
